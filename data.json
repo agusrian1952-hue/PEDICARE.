@@ -1,0 +1,13 @@
+[
+  {
+    "id": "demam",
+    "title": "Demam pada Anak",
+    "definition": "Demam adalah suhu tubuh ≥38°C.",
+    "steps": [
+      "Ukur suhu",
+      "Berikan cairan",
+      "Jika perlu beri obat sesuai dosis"
+    ],
+    "video": ""
+  }
+]
